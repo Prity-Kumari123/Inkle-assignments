@@ -1,0 +1,175 @@
+.sample-table {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.sample-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+.sample-table th,
+.sample-table td {
+  border-bottom: 1px solid #f0eef6;
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.sample-table th {
+  background: #fff;
+  cursor: pointer;
+  color: #666;
+  font-weight: 600;
+  font-size: 13px;
+  border-bottom: 2px solid #f0eef6;
+}
+
+.entity-link {
+  color: #5b21b6;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.gender-chip {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #fff;
+}
+.gender-chip.male { background: #ffbfd6; color: #b71c1c; }
+.gender-chip.female { background: #d7efff; color: #0b6fb2; }
+.gender-chip.other { background: #e7e7e7; color: #333; }
+
+.table-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.controls-left { flex: 1; color: #666; }
+.controls-right { display: flex; align-items: center; gap: 8px; }
+
+.country-filter-panel {
+  position: absolute;
+  right: 20px;
+  top: 56px;
+  background: white;
+  border: 1px solid #f2e9ff;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+  padding: 12px;
+  border-radius: 6px;
+  z-index: 80;
+  min-width: 160px;
+}
+
+.country-filter-item { display:flex; align-items:center; gap:8px; padding:6px 0; }
+.country-filter-actions { display:flex; justify-content:flex-end; margin-top:8px; }
+.clear-filter { background:transparent; border:none; color:#6b6b6b; cursor:pointer; }
+
+.pagination {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.edit-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 6px;
+}
+
+.edit-btn:hover {
+  background: rgba(25, 118, 210, 0.08);
+  border-radius: 4px;
+}
+
+/* Dialog / Modal styles to match provided design */
+.edit-dialog-title {
+  position: relative;
+  padding-right: 48px;
+  font-weight: 600;
+}
+
+.dialog-close-btn {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+}
+
+.edit-form .field-name {
+  margin-bottom: 16px;
+}
+
+.edit-form .field-country {
+  margin-bottom: 16px;
+}
+
+.country-list {
+  border: 1px solid #ece7f9;
+  background: #fff;
+  border-radius: 6px;
+  padding: 8px;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.country-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-bottom: 1px dashed #f0edf6;
+}
+
+.country-item:last-child {
+  border-bottom: none;
+}
+
+.country-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.country-icon {
+  color: #6b6b6b;
+}
+
+.country-name {
+  font-size: 14px;
+  color: #333;
+}
+
+.country-edit {
+  color: #6a00ff; /* purple edit icon */
+}
+
+.cancel-btn {
+  color: rgba(0,0,0,0.6);
+}
+
+.save-btn {
+  background: #6a00ff;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #4f00c9;
+}

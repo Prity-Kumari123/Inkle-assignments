@@ -1,0 +1,31 @@
+.main-component {
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fff;
+  margin-top: 1rem;
+  // max-width: 420px;
+}
+
+.sample-title {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+}
+
+.sample-desc {
+  margin: 0 0 12px 0;
+  color: #555;
+}
+
+.sample-btn {
+  padding: 6px 10px;
+  border: none;
+  background: #1976d2;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.sample-btn:hover {
+  background: #155fa0;
+}
